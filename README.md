@@ -38,6 +38,12 @@ Last update: **27.10.2026**
 	- [IPython Notebook (ipynb)](CH-CASM-M-06-Harmonic_Analysis-Seminar.ipynb)
     - [Open in Google Colab](https://colab.research.google.com/github/CHBamberg/CH-CASM-M-2026/blob/main/CH-CASM-M-06-Harmonic_Analysis-Seminar.ipynb)
 
+- 06 - Harmonic Analysis
+	- [IPython Notebook (ipynb)](CH-CASM-M-07-Music_Transcription_1-Seminar.ipynb)
+    - [Open in Google Colab](https://colab.research.google.com/github/CHBamberg/CH-CASM-M-2026/blob/main/CH-CASM-M-07-Music_Transcription_1-Seminar.ipynb)
+
+
+
 
 
 
