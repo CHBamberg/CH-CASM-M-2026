@@ -46,6 +46,10 @@ Last update: **27.10.2026**
 	- [IPython Notebook (ipynb)](CH-CASM-M-08-Music_Transcription_2-Seminar.ipynb)
     - [Open in Google Colab](https://colab.research.google.com/github/CHBamberg/CH-CASM-M-2026/blob/main/CH-CASM-M-08-Music_Transcription_2-Seminar.ipynb)
 
+- 09 - Sound Event Detection
+	- [IPython Notebook (ipynb)](CH-CASM-M-09-Sound_Event_Detection-Seminar.ipynb)
+    - [Open in Google Colab](https://colab.research.google.com/github/CHBamberg/CH-CASM-M-2026/blob/main/CH-CASM-M-09-Sound_Event_Detection-Seminar.ipynb)
+
 
 
 
